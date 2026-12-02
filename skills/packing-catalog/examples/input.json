@@ -1,0 +1,18 @@
+{
+  "days": 4,
+  "catalog": [
+    "passport",
+    "charger",
+    "medicine",
+    "jacket",
+    "socks",
+    "shirt"
+  ],
+  "items": [
+    "passport",
+    "charger",
+    "medicine",
+    "jacket",
+    "socks"
+  ]
+}
